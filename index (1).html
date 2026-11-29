@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATLAS | فروش سرویس</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #061b3a;
+  color: white;
+  line-height: 1.9;
+}
+
+header {
+  background: linear-gradient(135deg,#087cff,#003b9e);
+  padding: 35px 15px;
+  text-align: center;
+  border-bottom: 3px solid #21a6ff;
+}
+
+header h1 {
+  font-size: 48px;
+  letter-spacing: 5px;
+  color: #42b6ff;
+  text-shadow: 0 0 15px #21a6ff;
+}
+
+header p {
+  color: #d6eaff;
+}
+
+.container {
+  width: 92%;
+  max-width: 850px;
+  margin: 25px auto;
+}
+
+.card {
+  background: #102c53;
+  border: 1px solid #24558a;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 20px #0003;
+}
+
+h2 {
+  color: #42b6ff;
+  margin-bottom: 12px;
+  font-size: 21px;
+}
+
+.support a {
+  display: inline-block;
+  color: #fff;
+  background: #087cff;
+  padding: 9px 15px;
+  border-radius: 8px;
+  margin: 5px;
+  text-decoration: none;
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 15px;
+}
+
+.plan {
+  background: #0b2242;
+  border: 1px solid #2865a3;
+  padding: 16px;
+  border-radius: 13px;
+  text-align: center;
+}
+
+.plan h3 {
+  color: #40b5ff;
+  margin-bottom: 10px;
+}
+
+.plan p {
+  padding: 3px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 9px;
+  background: #13c875;
+  color: #001d12;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+button:hover {
+  background: #00e58a;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: 1px solid #3775b5;
+  border-radius: 8px;
+  background: #061b3a;
+  color: white;
+  font-size: 15px;
+}
+
+#result {
+  display: none;
+  background: #064b37;
+  border: 1px solid #14d68a;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  background: #03132a;
+  padding: 22px;
+  color: #b6c9df;
+  margin-top: 35px;
+}
+
+.price {
+  color: #24df91;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ATLAS</h1>
+  <p>خدمات اینترنتی و فروش سرویس‌های V2Ray</p>
+</header>
+
+<div class="container">
+
+<section class="card">
+  <h2>درباره اطلس</h2>
+  <p>
+    ارائه سرویس‌های کانفیگ V2Ray با تنظیمات تونل‌شده،
+    سرعت مناسب و پلن‌های متنوع.
+    وضعیت سرعت و پایداری سرویس‌ها به شرایط شبکه بستگی دارد.
+  </p>
+</section>
+
+<section class="card support">
+  <h2>پشتیبانی ۲۴ ساعته</h2>
+  <p>برای راهنمایی و ثبت سفارش با پشتیبانی ارتباط بگیرید.</p>
+
+  <a href="https://t.me/Mr_alireza1391" target="_blank">
+    پشتیبانی تلگرام
+  </a>
+
+  <p>شماره تماس: 09107287335 | برای مشاوره در تماس باشید.</p>
+</section>
+
+<section class="card">
+  <h2>فروشگاه اطلس</h2>
+  <p>سرویس موردنظر خود را انتخاب کنید:</p>
+  <br>
+
+  <h2>پلن یک ماهه</h2>
+  <div class="plans">
+
+    <div class="plan">
+      <h3>۱۰ گیگ</h3>
+      <p>یک ماهه - تونل شده</p>
+      <button onclick="choose('۱۰ گیگ - یک ماهه')">ثبت سفارش</button>
+    </div>
+
+    <div class="plan">
+      <h3>۲۰ گیگ</h3>
+      <p>یک ماهه - تونل شده</p>
+      <button onclick="choose('۲۰ گیگ - یک ماهه')">ثبت سفارش</button>
+    </div>
+
+    <div class="plan">
+      <h3>۳۰ گیگ</h3>
+      <p>یک ماهه - تونل شده</p>
+      <button onclick="choose('۳۰ گیگ - یک ماهه')">ثبت سفارش</button>
+    </div>
+
+    <div class="plan">
+      <h3>۵۰ گیگ</h3>
+      <p>یک ماهه - تونل شده</p>
+      <button onclick="choose('۵۰ گیگ - یک ماهه')">ثبت سفارش</button>
+    </div>
+
+    <div class="plan">
+      <h3>۱۰۰ گیگ</h3>
+      <p>یک ماهه - تونل شده</p>
+      <button onclick="choose('۱۰۰ گیگ - یک ماهه')">ثبت سفارش</button>
+    </div>
+
+  </div>
+
+  <br>
+  <h2>پلن دو ماهه</h2>
+
+  <div class="plans">
+
+    <div class="plan">
+      <h3>۵۰ گیگ</h3>
+      <p>دو ماهه - تونل شده</p>
+      <button onclick="choose('۵۰ گیگ - دو ماهه')">ثبت سفارش</button>
+    </div>
+
+    <div class="plan">
+      <h3>۱۰۰ گیگ</h3>
+      <p>دو ماهه - تونل شده</p>
+      <button onclick="choose('۱۰۰ گیگ - دو ماهه')">ثبت سفارش</button>
+    </div>
+
+    <div class="plan">
+      <h3>۲۰۰ گیگ</h3>
+      <p>دو ماهه - تونل شده</p>
+      <button onclick="choose('۲۰۰ گیگ - دو ماهه')">ثبت سفارش</button>
+    </div>
+
+  </div>
+
+  <br>
+  <h2>پلن سه ماهه</h2>
+
+  <div class="plans">
+
+    <div class="plan">
+      <h3>۱۰۰ گیگ</h3>
+      <p>سه ماهه - تونل شده</p>
+      <button onclick="choose('۱۰۰ گیگ - سه ماهه')">ثبت سفارش</button>
+    </div>
+
+    <div class="plan">
+      <h3>۲۰۰ گیگ</h3>
+      <p>سه ماهه - تونل شده</p>
+      <button onclick="choose('۲۰۰ گیگ - سه ماهه')">ثبت سفارش</button>
+    </div>
+
+    <div class="plan">
+      <h3>۳۰۰ گیگ</h3>
+      <p>سه ماهه - تونل شده</p>
+      <button onclick="choose('۳۰۰ گیگ - سه ماهه')">ثبت سفارش</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="card">
+  <h2>سرویس انتخابی</h2>
+  <p>هر گیگ: <span class="price">۴,۰۰۰ تومان</span></p>
+  <p>قیمت در حال تغییر است و قبل از پرداخت تأیید می‌شود.</p>
+
+  <input type="number" id="customGB" min="1"
+  placeholder="حجم موردنظر به گیگ">
+
+  <p id="customPrice">قیمت: --</p>
+
+  <button onclick="customChoose()">ثبت سفارش سرویس انتخابی</button>
+</section>
+
+<section class="card" id="order">
+  <h2>ثبت سفارش</h2>
+
+  <p>سرور مورد نظر:</p>
+
+  <input id="service" placeholder="ابتدا یک سرویس انتخاب کنید" readonly>
+
+  <input id="customer" placeholder="نام و نام خانوادگی خریدار">
+  <input id="phone" type="tel" placeholder="شماره تماس خریدار">
+
+  <button onclick="submitOrder()">ثبت نهایی سفارش</button>
+
+  <div id="result">
+    <h3>سفارش شما آماده ارسال است!</h3>
+    <p id="orderCode"></p>
+    <p id="orderDetails"></p>
+
+    <button onclick="sendTelegram()">ارسال سفارش به پشتیبانی</button>
+  </div>
+</section>
+
+<section class="card">
+  <h2>انتقال وجه</h2>
+  <p>اطلاعات پرداخت پس از تأیید سفارش توسط پشتیبانی اعلام می‌شود.</p>
+  <p>قبل از پرداخت، قیمت و مشخصات سرویس را با پشتیبانی هماهنگ کنید.</p>
+</section>
+
+</div>
+
+<footer>
+
+  <p style="
+    color: #ff3333;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 12px;
+  ">
+    ⚠️ قیمت‌های سرورها در حال تغییر می‌باشد؛
+    برای اطلاع از قیمت به‌روز با پشتیبانی در ارتباط باشید.
+  </p>
+
+  <p>© اطلس | تمامی حقوق این سایت محفوظ می‌باشد.</p>
+
+</footer>
+
+<script>
+let currentCode = "";
+let currentName = "";
+let currentPhone = "";
+let currentService = "";
+
+const usedCodes = new Set();
+
+function choose(name) {
+  document.getElementById("service").value = name;
+
+  document.getElementById("order").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+document.getElementById("customGB").addEventListener("input", function() {
+
+  let gb = Number(this.value);
+  let price = gb * 4000;
+
+  document.getElementById("customPrice").innerText =
+    gb > 0
+    ? "قیمت تقریبی: " + price.toLocaleString("fa-IR") + " تومان"
+    : "قیمت: --";
+
+});
+
+function customChoose() {
+
+  let gb = Number(document.getElementById("customGB").value);
+
+  if (!Number.isInteger(gb) || gb < 1) {
+    alert("حجم معتبر وارد کنید");
+    return;
+  }
+
+  choose(gb + " گیگ - سرویس انتخابی");
+}
+
+function submitOrder() {
+
+  let name = document.getElementById("customer").value.trim();
+  let phone = document.getElementById("phone").value.trim();
+  let service = document.getElementById("service").value;
+
+  if (!name || !phone || !service) {
+    alert("لطفاً تمام اطلاعات را وارد کنید");
+    return;
+  }
+
+  currentName = name;
+  currentPhone = phone;
+  currentService = service;
+
+  do {
+    currentCode = String(
+      Math.floor(100000 + Math.random() * 900000)
+    );
+  } while (usedCodes.has(currentCode));
+
+  usedCodes.add(currentCode);
+
+  document.getElementById("orderCode").innerText =
+    "کد سفارش: " + currentCode;
+
+  document.getElementById("orderDetails").innerText =
+    "نام: " + name + "\nسرویس: " + service;
+
+  document.getElementById("result").style.display = "block";
+}
+
+function sendTelegram() {
+
+  let message =
+    "سلام، درخواست ثبت سفارش دارم.%0A" +
+    "نام: " + encodeURIComponent(currentName) + "%0A" +
+    "شماره: " + encodeURIComponent(currentPhone) + "%0A" +
+    "سرویس: " + encodeURIComponent(currentService) + "%0A" +
+    "کد سفارش: " + currentCode;
+
+  window.open(
+    "https://t.me/Mr_alireza1391?text=" + message,
+    "_blank"
+  );
+}
+</script>
+
+</body>
+</html>
+
